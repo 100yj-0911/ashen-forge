@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>잿불 대장간 (Ashen Forge)</title>
+<meta name="description" content="불이 꺼져 가는 대장간에서 몇 번이고 다시 출발하는 2D 픽셀 액션 게임. Windows용 무료 다운로드.">
+<meta property="og:title" content="잿불 대장간 (Ashen Forge)">
+<meta property="og:description" content="불이 꺼져 가는 대장간에서 몇 번이고 다시 출발하는 2D 픽셀 액션 게임">
+<meta property="og:image" content="https://100yj-0911.github.io/ashen-forge/img/boss2.png">
+<meta name="theme-color" content="#17110f">
+<link rel="icon" href="../img/e_spark_lump.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<div id="page">
+<header class="hero">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../img/title.png">
+    <img class="hero-art" src="../img/title.webp" width="384" height="216" alt="">
+  </picture>
+  <div class="hero-text">
+    <h1><img src="../img/logo.png" width="218" height="59" alt="잿불 대장간"></h1>
+    <p>쓰러져도 불씨는 남는다. 불이 꺼져 가는 대장간에서 <br>몇 번이고 다시 출발하는 2D 액션 게임</p>
+    <div class="actions">
+      <a class="button main" href="https://github.com/100yj-0911/ashen-forge/releases/latest/download/AshenForge.zip">게임 다운로드</a>
+    </div>
+    <p class="small">Windows용 · 무료 · 약 56MB</p>
+  </div>
+</header>
+
+<main>
+<section class="wide">
+  <div class="copy">
+    <h2>맞는 순간, 화면이 멈춘다</h2>
+    <p>가장 먼저 만든 것은 그림이 아니라 때리는 느낌이다. 공격이 맞으면 화면이 아주 잠깐 멈칫하고, 흔들리고, 적이 밀려난다.</p>
+  </div>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../img/forge.png">
+    <img class="shot" src="../img/forge.webp" width="768" height="432" loading="lazy" alt="창을 든 주인공이 단조실에서 망치 인형과 싸우는 장면">
+  </picture>
+</section>
+
+<section>
+  <h2>거점에서 출발해, 보스까지</h2>
+  <ol class="flow">
+    <li><img class="shot" src="../img/hub.png" width="384" height="216" loading="lazy" alt="무기가 걸린 거점 대장간"><h3>거점</h3><p>벽에 걸린 무기를 고르고, 화로에서 몸을 단련한다.</p></li>
+    <li><img class="shot" src="../img/dungeon.png" width="384" height="216" loading="lazy" alt="사다리가 있는 던전 방"><h3>던전</h3><p>싸우고 탐험하며 무기와 갑옷을 강화한다.</p></li>
+    <li><img class="shot" src="../img/boss1_name.png" width="384" height="216" loading="lazy" alt="1스테이지 보스 버려진 시제품"><h3>보스</h3><p>공격을 읽고 피하며, 빈틈에 때린다.</p></li>
+  </ol>
+  <p class="note">쓰러지면 모은 잿불을 잃고 거점에서 되살아난다. 하지만 화로에서 단련한 힘은 남는다.</p>
+</section>
+
+<section>
+  <h2>지도는 들어갈 때마다 새로 그려진다</h2>
+  <div class="pair">
+    <article>
+      <img class="shot" src="../img/stage1.png" width="384" height="216" loading="lazy" alt="버려진 창고에서 싸우는 장면">
+      <h3>1스테이지 버려진 창고</h3>
+      <p>주인을 잃은 무기와 갑옷이 쌓인 곳. 녹슨 병사들이 아직 창고를 지킨다.</p>
+      <div class="maps"><img src="../img/map_a.png" width="668" height="230" loading="lazy" alt="창고 지도 예 1"><img src="../img/map_b.png" width="720" height="230" loading="lazy" alt="창고 지도 예 2"></div>
+    </article>
+    <article>
+      <img class="shot" src="../img/stage2.png" width="384" height="216" loading="lazy" alt="단조실에서 싸우는 장면">
+      <h3>2스테이지 단조실</h3>
+      <p>대장장이는 떠났지만 기계는 멈추는 법을 잊었다. 천장에서 망치가 내려온다.</p>
+      <div class="maps"><img src="../img/map_c.png" width="1032" height="196" loading="lazy" alt="단조실 지도 예 1"><img src="../img/map_d.png" width="1032" height="196" loading="lazy" alt="단조실 지도 예 2"></div>
+    </article>
+  </div>
+  <p class="small">게임이 실제로 만든 지도. 노란 칸은 출발, 빨간 칸은 보스.</p>
+</section>
+
+<section>
+  <h2>무기 네 가지, 싸우는 법도 네 가지</h2>
+  <div class="weapons">
+    <figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="../img/longsword.png"><img class="shot" src="../img/longsword.webp" width="256" height="144" loading="lazy" alt="검으로 연속 베기"></picture><figcaption><h3>대장장이의 검</h3><p>빠르게 이어지는 3연속 베기.</p></figcaption></figure>
+    <figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="../img/greathammer.png"><img class="shot" src="../img/greathammer.webp" width="256" height="144" loading="lazy" alt="망치로 내려찍기"></picture><figcaption><h3>재련용 망치</h3><p>느리지만 묵직하다. 휩쓸고, 내려찍는다.</p></figcaption></figure>
+    <figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="../img/spear.png"><img class="shot" src="../img/spear.webp" width="256" height="144" loading="lazy" alt="창으로 찌르기"></picture><figcaption><h3>그을린 창</h3><p>멀리서 찌르고, 우클릭으로 던진다.</p></figcaption></figure>
+    <figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="../img/bow.png"><img class="shot" src="../img/bow.webp" width="256" height="144" loading="lazy" alt="활로 쏘기"></picture><figcaption><h3>사냥용 활</h3><p>화살을 연달아 쏘거나, 우클릭으로 모아 쏜다.</p></figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>대장간에 남은 것들</h2>
+  <ul class="enemies">
+    <li><img src="../img/e_hound.png" width="120" height="57" loading="lazy" alt=""><h3>그을린 사냥개</h3><p>으르렁거린 뒤 달려든다</p></li>
+    <li><img src="../img/e_soldier.png" width="93" height="120" loading="lazy" alt=""><h3>녹슨 병사</h3><p>칼을 치켜들면 피할 때</p></li>
+    <li><img src="../img/e_crossbowman.png" width="111" height="120" loading="lazy" alt=""><h3>석궁병</h3><p>멀리서 쏘고 장전한다</p></li>
+    <li><img src="../img/e_shieldbearer.png" width="132" height="111" loading="lazy" alt=""><h3>방패병</h3><p>앞에서 때리면 막힌다</p></li>
+    <li><img src="../img/e_bat.png" width="129" height="90" loading="lazy" alt=""><h3>잿불 박쥐</h3><p>창고를 날아다닌다</p></li>
+    <li><img src="../img/e_hammer_doll.png" width="150" height="135" loading="lazy" alt=""><h3>망치 인형</h3><p>내려찍으면 바닥이 갈라진다</p></li>
+    <li><img src="../img/e_spark_lump.png" width="84" height="153" loading="lazy" alt=""><h3>불똥 쇳덩이</h3><p>쓰러지면 터진다</p></li>
+  </ul>
+  <div class="pair bosses">
+    <article>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="../img/boss1.png"><img class="shot" src="../img/boss1.webp" width="768" height="432" loading="lazy" alt="버려진 시제품이 갈고리에서 떨어져 싸우는 장면"></picture>
+      <h3>버려진 시제품</h3><p>1스테이지 보스. 갈고리에 매달린 낡은 갑옷이 떨어져 일어선다.</p>
+    </article>
+    <article>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="../img/boss2.png"><img class="shot" src="../img/boss2.webp" width="768" height="432" loading="lazy" alt="자동 단조기가 모루를 부수고 공격하는 장면"></picture>
+      <h3>자동 단조기</h3><p>2스테이지 보스. 일을 하던 기계가 침입자를 알아챈다.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>첫날에는 네모 상자였다</h2>
+  <p class="lead">화면은 모두 그날의 게임을 다시 실행해서 찍었다.</p>
+  <ol class="days">
+    <li><img class="shot" src="../img/day1.png" width="160" height="90" loading="lazy" alt="주황 상자와 회색 상자"><time datetime="2026-12-07">12월 7일</time><h3>움직이고 때리기</h3></li>
+    <li><img class="shot" src="../img/day2.png" width="320" height="180" loading="lazy" alt="배경 없이 보스와 싸우는 화면"><time datetime="2026-12-08">12월 8일</time><h3>그림과 첫 보스</h3></li>
+    <li><img class="shot" src="../img/day4.png" width="384" height="216" loading="lazy" alt="던전 방"><time datetime="2026-12-10">12월 10일</time><h3>무작위 던전</h3></li>
+    <li><img class="shot" src="../img/day16.png" width="384" height="216" loading="lazy" alt="자동 단조기 보스"><time datetime="2026-12-22">12월 22일</time><h3>두 번째 스테이지</h3></li>
+  </ol>
+  <p class="note">무엇을 만들지 정하고, 후보 중에서 고르고, 직접 플레이하며 고칠 점을 찾는 일은 만든 사람이 했다. 코드 작성은 Claude, 그림 생성은 OpenAI의 도움을 받았다.</p>
+</section>
+
+<section id="download" class="download">
+  <div>
+    <h2>직접 해 보기</h2>
+    <a class="button main" href="https://github.com/100yj-0911/ashen-forge/releases/latest/download/AshenForge.zip">게임 다운로드</a>
+    <p class="small">Windows용 zip · 약 56MB · 설치 없이 실행</p>
+    <ol class="steps">
+      <li>받은 zip 파일을 오른쪽 클릭해서 <b>압축 풀기</b>를 누른다.</li>
+      <li>폴더 안의 <b>AshenForge.exe</b>를 실행한다.</li>
+      <li>"Windows의 PC 보호" 창이 뜨면 <b>추가 정보 → 실행</b>을 누른다.</li>
+    </ol>
+    <p class="small">그 창은 개인이 만들어 서명이 없는 프로그램에 뜬다. 서명은 프로그램을 누가 만들었는지 증명하는 유료 표시다. 이 페이지에서 받은 파일일 때만 실행하자.</p>
+  </div>
+  <div>
+    <h3>조작법</h3>
+    <dl class="keys">
+      <dt><kbd>A</kbd> <kbd>D</kbd></dt><dd>걷기</dd>
+      <dt><kbd>Space</kbd></dt><dd>점프</dd>
+      <dt><kbd>S</kbd> + <kbd>Space</kbd></dt><dd>발판 아래로</dd>
+      <dt><kbd>W</kbd> <kbd>S</kbd></dt><dd>사다리</dd>
+      <dt><kbd>좌클릭</kbd></dt><dd>마우스 쪽으로 공격</dd>
+      <dt><kbd>우클릭</kbd></dt><dd>창 던지기, 활 모아 쏘기</dd>
+      <dt><kbd>Shift</kbd></dt><dd>구르기</dd>
+      <dt><kbd>E</kbd></dt><dd>줍기, 문, 말 걸기</dd>
+      <dt><kbd>Tab</kbd></dt><dd>지도와 무기 정보</dd>
+      <dt><kbd>Esc</kbd></dt><dd>도움말, 저장하고 나가기</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>만든 사람 pobjun · Godot Engine으로 제작</p>
+  <p><a href="../CREDITS.txt">사용한 자료와 출처</a> · <a href="../LICENSES.txt">라이선스</a></p>
+</footer>
+</div>
+
+</body>
+</html>
