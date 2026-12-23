@@ -25,6 +25,8 @@ a { color: var(--gold); }
 .hero h1 img { width: min(100%, 654px); }
 .hero p { font-size: clamp(17px, 1.7vw, 22px); }
 .hero p.small { font-size: 15px; }
+.demo b { display: inline-block; margin-right: 6px; padding: 1px 9px; font-family: Galmuri, "Malgun Gothic", sans-serif; color: var(--gold); border: 2px solid var(--gold); }
+.download .demo { margin-top: 20px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 main > section { max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 104px) var(--edge) 0; }
