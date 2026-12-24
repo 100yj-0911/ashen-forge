@@ -23,9 +23,9 @@
   <div class="hero-text">
     <h1><img src="img/logo.png" width="218" height="59" alt="잿불 대장간"></h1>
     <p>쓰러져도 불씨는 남는다. 불이 꺼져 가는 대장간에서 <br>몇 번이고 다시 출발하는 2D 액션 게임</p>
+    <p class="demo"><b>데모 버전</b> 아직 만드는 중인 게임이다. <br>지금은 두 번째 스테이지까지 할 수 있다.</p>
     <div class="actions">
-      <a class="button main" href="https://github.com/100yj-0911/ashen-forge/releases/latest/download/AshenForge.zip">게임 다운로드</a>
-      <button class="button" type="button" data-present>발표 모드</button>
+      <a class="button main" href="https://github.com/100yj-0911/ashen-forge/releases/latest/download/AshenForge.zip">데모 다운로드</a>
     </div>
     <p class="small">Windows용 · 무료 · 약 56MB</p>
   </div>
@@ -120,8 +120,9 @@
 <section id="download" class="download">
   <div>
     <h2>직접 해 보기</h2>
-    <a class="button main" href="https://github.com/100yj-0911/ashen-forge/releases/latest/download/AshenForge.zip">게임 다운로드</a>
+    <a class="button main" href="https://github.com/100yj-0911/ashen-forge/releases/latest/download/AshenForge.zip">데모 다운로드</a>
     <p class="small">Windows용 zip · 약 56MB · 설치 없이 실행</p>
+    <p class="demo"><b>데모 버전</b> 완성된 게임이 아니다. 스테이지 두 개와 보스 둘이 들어 있고, 다음 스테이지는 아직 만들지 않았다.</p>
     <ol class="steps">
       <li>받은 zip 파일을 오른쪽 클릭해서 <b>압축 풀기</b>를 누른다.</li>
       <li>폴더 안의 <b>AshenForge.exe</b>를 실행한다.</li>
@@ -153,81 +154,5 @@
 </footer>
 </div>
 
-<!-- 발표 모드: 화면을 가득 채우는 16:9 슬라이드. script.js가 열고 닫는다 -->
-<div id="deck" role="dialog" aria-modal="true" aria-label="발표 모드" tabindex="-1" hidden>
-<div class="stage">
-  <section class="slide s-title">
-    <img class="bg" src="img/title.webp" alt="">
-    <div><img class="logo" src="img/logo.png" alt="잿불 대장간"><h2>3주 동안 만든 2D 액션 게임</h2><p>만든 사람 pobjun</p></div>
-  </section>
-
-  <section class="slide">
-    <h2>만들고 싶었던 것은 두 가지 느낌</h2>
-    <div class="s-goal"><img src="img/hit.png" alt="망치로 적을 내려치는 순간">
-      <ol><li><b>제대로 맞았다</b><p>맞는 순간 화면이 멈칫하고 적이 밀려난다</p></li><li><b>드디어 이겼다</b><p>처음엔 못 이기던 보스를 강해져서 꺾는다</p></li></ol></div>
-  </section>
-
-  <section class="slide">
-    <h2>쓰러져도 대장간에서 다시 출발한다</h2>
-    <div class="s-cols three">
-      <div><img src="img/hub.png" alt="거점"><b>거점</b><p>무기를 고르고 화로에서 몸을 단련한다</p></div>
-      <div><img src="img/dungeon.png" alt="던전"><b>던전</b><p>싸우고 탐험하며 무기와 갑옷을 강화한다</p></div>
-      <div><img src="img/boss1_name.png" alt="보스"><b>보스</b><p>공격을 읽고 피하며 빈틈에 때린다</p></div>
-    </div>
-    <p class="s-note">쓰러지면 모은 잿불을 잃는다. 화로에서 단련한 힘은 남는다.</p>
-  </section>
-
-  <section class="slide">
-    <h2>스테이지는 둘, 지도는 들어갈 때마다 새로</h2>
-    <div class="s-cols two">
-      <div><img src="img/stage1.png" alt="버려진 창고"><b>1스테이지 버려진 창고</b><div class="maps"><img src="img/map_a.png" alt="지도 예 1"><img src="img/map_b.png" alt="지도 예 2"></div></div>
-      <div><img src="img/stage2.png" alt="단조실"><b>2스테이지 단조실</b><div class="maps"><img src="img/map_c.png" alt="지도 예 1"><img src="img/map_d.png" alt="지도 예 2"></div></div>
-    </div>
-  </section>
-
-  <section class="slide s-half">
-    <div><h2>직접 보여 드리겠습니다</h2><p>무기 고르기와 첫 전투</p><p>2스테이지 보스 자동 단조기</p></div>
-    <img src="img/boss2.webp" alt="자동 단조기 전투">
-  </section>
-
-  <section class="slide">
-    <h2>첫날에는 네모 상자였다</h2>
-    <div class="s-cols four">
-      <div><img src="img/day1.png" alt="첫날 화면"><time>12월 7일</time><b>움직이고 때리기</b><p>주인공은 주황 상자, 상대는 회색 상자</p></div>
-      <div><img src="img/day2.png" alt="둘째 날 화면"><time>12월 8일</time><b>그림과 첫 보스</b><p>배경은 아직 없지만 보스와 싸울 수 있다</p></div>
-      <div><img src="img/day4.png" alt="넷째 날 화면"><time>12월 10일</time><b>무작위 던전</b><p>들어갈 때마다 지도가 달라진다</p></div>
-      <div><img src="img/day16.png" alt="12월 22일 화면"><time>12월 22일</time><b>두 번째 스테이지</b><p>새 적, 새 보스와 전용 그림까지</p></div>
-    </div>
-  </section>
-
-  <section class="slide">
-    <h2>직접 해 보고, 마음에 안 들면 고쳤다</h2>
-    <div class="s-cols two change">
-      <div><img src="img/before.png" alt="고치기 전"><p>전: 보스가 그냥 서 있다</p></div>
-      <div><img src="img/after.png" alt="고친 뒤"><p class="after">후: 갈고리에 매달려 있다가 떨어진다</p></div>
-      <div class="box"><b>흡혈</b><p>전: 때릴 때마다 회복</p><p class="after">후: 무기로 쓰러뜨릴 때만 회복</p></div>
-      <div class="box"><b>남아도는 잿불과 코인</b><p>전: 후반에 쓸 곳이 없음</p><p class="after">후: 특성 다시 뽑기, 상점 재입고</p></div>
-    </div>
-  </section>
-
-  <section class="slide">
-    <h2>정하고 고르는 일은 내가, 쓰고 그리는 일은 AI가</h2>
-    <div class="s-cols roles">
-      <div><b>내가 한 일</b><p>만들 게임과 규칙 정하기</p><p>그림과 소리를 후보 중에서 고르기</p><p>직접 플레이하며 고칠 점 찾기</p><p>난이도 수치 정하기</p></div>
-      <div><b>AI가 도운 일</b><p>코드 작성 (Claude)</p><p>그림 생성 (OpenAI)</p><p>자동 검사로 고장 찾기</p></div>
-      <div><b>그 밖의 재료</b><p>음악, 효과음, 글꼴은 무료로 공개된 것을 썼다</p></div>
-    </div>
-    <div class="s-dolls"><p>새 적 '망치 인형'의 후보 여섯 장 중 세 장. 노란 칸을 골랐다</p><img src="img/doll_A.png" alt="후보 1"><img src="img/doll_B.png" alt="후보 2"><img class="picked" src="img/doll_C.png" alt="고른 후보"></div>
-  </section>
-
-  <section class="slide s-half">
-    <div><h2>들어 주셔서 감사합니다</h2><p>다음 스테이지: 담금질실</p></div>
-    <figure><img class="qr" src="img/qr.svg" alt="웹사이트 주소 QR 코드"><figcaption>여기서 게임을 받을 수 있습니다<br><b>100yj-0911.github.io/ashen-forge</b></figcaption></figure>
-  </section>
-</div>
-<p class="deck-bar"><button type="button" data-go="-1" aria-label="이전 슬라이드">◀</button><span id="count" aria-live="polite"></span><button type="button" data-go="1" aria-label="다음 슬라이드">▶</button><button type="button" data-close>끝내기 (Esc)</button></p>
-</div>
-
-<script src="script.js"></script>
 </body>
 </html>
