@@ -36,6 +36,8 @@ Godot Engine 4.7 — https://godotengine.org (MIT License)
               자동 단조기의 불티·큰 충격파·쏟아지는 쇳물·몸의 스파크도 pixelfx 엔진으로 새로 만듦
               (art/master/pixelfx-scrape-spark, art/master/pixelfx-shock-wave, art/master/pixelfx-slag,
               art/master/pixelfx-body-spark)
+              쌍도끼의 휘두르기·돌진도 pixelfx 엔진으로 새로 만듦 (art/master/pixelfx-axe)
+              받침대 불그릇의 불도 pixelfx 엔진으로 새로 만듦 (art/master/pixelfx-bowl-fire)
   각 이펙트 폴더(art/fx/*/CREDITS.txt)에 효과별 설정이 함께 있다.
 
 소리·글꼴
@@ -55,6 +57,7 @@ Godot Engine 4.7 — https://godotengine.org (MIT License)
   Julien Matthey — Fireball — https://opengameart.org/content/fireball-1
   Legit Audio — Fire Staff Sound Effects — https://opengameart.org/content/fire-staff-sound-effects
   Ben Jaszczak & Brian Nelson (Still North Media) — Medieval sound effects - Weapon Textures — https://opengameart.org/content/medieval-sound-effects-weapon-textures
+  C_Sander — chains_whipAndTighten — https://freesound.org/people/C_Sander/sounds/733608/
   (코인·구매 소리는 Kenney RPG Audio의 handleCoins, clothBelt2를 잘라 섞었다)
   (도움말 업데이트 알림 소리는 Kenney RPG Audio의 bookFlip2를 다듬었다)
   (1스테이지 보스 등장의 사슬·갈고리 소리는 Kenney RPG Audio의 handleCoins2, metalLatch와 Impact Sounds의 쇳소리를 낮춰 섞었다)
@@ -68,6 +71,8 @@ Godot Engine 4.7 — https://godotengine.org (MIT License)
   (수식어를 다시 벼리는 소리는 vishwajai Blacksmith's Hammer 모루 소리와 RPG Sound Pack의 bubble을 겹치고, 담금질 치익 소리는 직접 만든 잡음으로 섞었다)
   (보스 문의 잠긴 소리·열쇠 소리는 Kenney RPG Audio·Impact Sounds, rubberduck 쇠 소리, themightyglider Iron Door를 겹쳐 섞었다)
   (보스 소리 6개는 위의 괴물 포효·쇠·돌 깨지는 소리와 Kenney의 폭발·타격음을 겹쳐 새로 섞었다)
+  (쌍도끼 소리는 Medieval sound effects의 Axe Swing에서 한 번씩 휘두른 소리를 잘라 썼다)
+  (사슬 월도 소리는 Medieval sound effects의 Spear Swing에 C_Sander의 사슬 소리를 잘라 겹쳤다)
   (망치 인형의 내려찍는 소리는 위의 둔기 타격·돌 깨지는 소리와 모루 소리를 낮춰 겹쳐 만들었다)
   (자동 단조기의 망치 소리는 첫 보스의 내려찍는 소리와 모루 소리를 겹쳐 만들었고, 맞부딪치는 소리도 모루 소리에 불똥 쇳덩이의 폭발 소리를 겹쳤다. 바닥을 긁는 소리는 직접 합성했다. 포효는 첫 보스의 포효와 긁는 소리, 문 소리를 변형했고, 주인공을 쳐다볼 때의 소리는 직접 합성한 소리에 모루 소리를 거꾸로 얹었다)
   (불똥 쇳덩이가 터지는 소리는 위 보스 소리의 폭발음을 높이고 직접 만든 잡음을 겹쳤고, 불이 치솟는 치지직은 직접 합성했다)
