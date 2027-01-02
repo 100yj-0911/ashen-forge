@@ -36,7 +36,11 @@ main > section { max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 10
 .flow, .days, .pair, .weapons { display: grid; gap: 32px 28px; margin-top: 32px; }
 .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .pair, .weapons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.days { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 20px; }
+.trio, .weapons { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.trio .maps { grid-template-columns: minmax(0, 1fr); } /* 세 칸이면 지도가 너무 작아져서 위아래로 놓는다 */
+.days { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px 20px; }
+.news { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 40px; margin-top: 16px; }
+.news p { color: var(--dim); }
 .flow p, .pair p, .weapons p, .enemies p, .lead { color: var(--dim); }
 .days time { display: block; margin-top: 14px; color: var(--ember); font-size: 16px; }
 .days h3 { margin-top: 2px; }
@@ -57,13 +61,14 @@ main > section { max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 10
 kbd { display: inline-block; padding: 2px 9px; font-size: 14px; background: var(--card); border: 1px solid #6b564b; }
 footer { margin-top: 96px; padding: 32px var(--edge); text-align: center; font-size: 15px; color: var(--dim); background: #100b0a; }
 
+@media (min-width: 801px) { .enemies { grid-template-columns: repeat(5, minmax(0, 1fr)); } } /* 열 마리를 다섯씩 두 줄로 */
 @media (max-width: 800px) {
   .hero { min-height: 92svh; align-items: start; }
   .hero-art { object-position: 86% bottom; }
   .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#17110fd9 40%, #17110f00 75%); } /* 좁은 화면에서는 글과 화로가 겹쳐서 글 뒤를 어둡게 */
   .hero-text { z-index: 1; }
   .hero br { display: none; }
-  .wide, .flow, .pair, .weapons, .download { grid-template-columns: minmax(0, 1fr); }
+  .wide, .flow, .pair, .weapons, .news, .download { grid-template-columns: minmax(0, 1fr); }
   .days { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
